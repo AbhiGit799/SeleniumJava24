@@ -1,0 +1,91 @@
+Section 25: Framework Part 8 - Integrating Cucumber Wrapper into Selenium Framework
+=========================================================================================
+
+https://rahulshettyacademy.com/dropdownsPractise/
+
+https://rahulshettyacademy.com/angularpractice/
+
+https://rahulshettyacademy.com/AutomationPractice/
+
+https://rahulshettyacademy.com/seleniumPractise/#/
+
+https://the-internet.herokuapp.com/ --> Dynamic Loading
+
+https://the-internet.herokuapp.com/dynamic_loading/1
+
+https://rahulshettyacademy.com/loginpagePractise/
+
+
+https://rahulshettyacademy.com/loginpagePractise/
+
+https://jqueryui.com/droppable/
+
+https://rahulshettyacademy.com/AutomationPractice/ <--
+
+https://rahulshettyacademy.com/seleniumPractise/#/offers
+
+
+https://rahulshettyacademy.com/angularAppdemo
+
+https://chromedevtools.github.io/devtools-protocol/
+
+https://earth.google.com/web/
+
+
+httpbin.org/basic-auth/foo/bar
+Username = foo
+password = bar
+
+
+https://rahulshettyacademy.com/client/#/auth/login <---{Used}
+ab12@yopmail.com
+Abc#1234
+
+cd@yopmail.com
+Cde#1234
+============================================================================================================================
+
+If the class is in the default package (no package declaration), you can extend it directly without an import, but this is not working?
+Ans => Ah, that explains the confusion. In Java, classes in the default package (no package declaration)
+cannot be imported into classes that are in a named package.
+That’s why your extends ExternalClass attempt fails when your subclass is inside a proper package.
+
+
+==============================================================================================================================
+
+191. Important Note - How much Cucumber does this course cover?
+
+192. Introduction to cucumber and its terminologies with examples
+
+193. Setting up cucumber dependencies into Framework and create feature files
+
+194. Implement Step definitions for features and understand regular expressions
+
+195. Inject Selenium code in Step definition and introduction to Tidy Gherkin Plugin
+
+196. Introduction to TestNG Test Runner to run Cucumber feature files
+
+197. Control the Cucumber feature files execution with Tags and Background keywords
+
+mvn test -PCucumberTests
+
+        <profile>
+            <id>CucumberTests</id>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-surefire-plugin</artifactId>
+                        <version>3.5.4</version>
+                        <configuration>
+                          <includes>
+                            <include>**/TestNGTestRunner.java</include>
+                          </includes>
+                        </configuration>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+
+
+Tidy Gherkin Plugin in Chrome.

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="AutomationSuite" parallel="tests">
+
+    <listeners>
+        <listener class-name="Listeners"/>
+    </listeners>
+
+    <test thread-count="5" name="Error Validation Test">
+        <classes>
+            <class name="ErrorValidation"/>
+        </classes>
+    </test>
+
+    <test thread-count="5" name="Submit Order Test">
+        <classes>
+            <class name="SubmitOrder2"/>
+        </classes>
+    </test>
+
+</suite>
+
+
+<!--thread-count = 5
+
+tells the number of methods will execute in that test file in parallel. If you have 5 methods in that test file, all 5 will execute in parallel. If you have 10 methods, only 5 will execute in parallel and the remaining 5 will execute after the first 5 are completed.
+
+-->

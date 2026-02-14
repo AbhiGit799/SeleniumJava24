@@ -1,0 +1,16 @@
+[
+{
+  "email" : "ab12@yopmail.com",
+  "password": "Abc#1234",
+  "product" : "ZARA COAT 3"
+    
+},
+
+{
+    "email" : "cd@yopmail.com",
+    "password": "Cde#1234",
+    "product" : "ADIDAS ORIGINAL"
+    
+}
+
+]

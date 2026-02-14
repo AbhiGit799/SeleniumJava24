@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="AutomationSuite" parallel="tests">
+
+    <listeners>
+        <listener class-name="Listeners"/>
+    </listeners>
+
+    <groups>
+        <run>
+            <include name="ErrorHandling"/>
+        </run>
+    </groups>
+
+    <test thread-count="5" name="Error Validation Test">
+        <classes>
+            <class name="ErrorValidation"/>
+        </classes>
+    </test>
+
+
+
+</suite>
